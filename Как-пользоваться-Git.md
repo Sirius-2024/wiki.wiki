@@ -72,5 +72,5 @@
 Это всего лишь небольшой набор команд, и Git предоставляет множество других возможностей. Эти команды являются основой для работы с репозиториями в Git.
 
 Ссылки:
-https://habr.com/ru/articles/541258/
-https://githowto.com/ru
+- https://habr.com/ru/articles/541258/
+- https://githowto.com/ru
